@@ -1,0 +1,15 @@
+.venv/
+.env
+.env.*
+!.env.example
+.run/
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.sqlite3-*
+node_modules/
+.next/
+frontend/.env*
+.coverage*
+.pytest_cache/
+.ruff_cache/
