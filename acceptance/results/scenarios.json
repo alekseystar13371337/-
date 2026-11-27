@@ -1,0 +1,292 @@
+[
+  {
+    "scenario": "P-01",
+    "requirement": "ФТ-8",
+    "conditions": "Администратор платформы, клуб А",
+    "action": "GET /api/leads",
+    "expected": "200 и список заявок",
+    "actual": "HTTP 200, заявок 1",
+    "status": "Пройдено",
+    "evidence": {}
+  },
+  {
+    "scenario": "P-02",
+    "requirement": "ФТ-8",
+    "conditions": "Администратор клуба А",
+    "action": "GET /api/leads",
+    "expected": "403",
+    "actual": "HTTP 403",
+    "status": "Пройдено",
+    "evidence": {}
+  },
+  {
+    "scenario": "P-03",
+    "requirement": "ФТ-3, НФТ-2",
+    "conditions": "Клуб А, 4 спортсмена",
+    "action": "GET /api/athletes",
+    "expected": "видны только спортсмены клуба А",
+    "actual": "HTTP 200, ids=[7, 6, 4, 1, 3, 2]",
+    "status": "Пройдено",
+    "evidence": {}
+  },
+  {
+    "scenario": "P-04",
+    "requirement": "ФТ-3",
+    "conditions": "Карточка клуба Б",
+    "action": "GET /api/athletes/<чужой>",
+    "expected": "404",
+    "actual": "HTTP 404",
+    "status": "Пройдено",
+    "evidence": {}
+  },
+  {
+    "scenario": "P-05",
+    "requirement": "ФТ-3",
+    "conditions": "Карточка клуба Б",
+    "action": "PATCH /api/athletes/<чужой>",
+    "expected": "404, запись не изменена",
+    "actual": "HTTP 404, имя в БД: Кузнецов Лев",
+    "status": "Пройдено",
+    "evidence": {}
+  },
+  {
+    "scenario": "P-06",
+    "requirement": "ФТ-3",
+    "conditions": "Карточка клуба Б",
+    "action": "DELETE /api/athletes/<чужой>",
+    "expected": "404, запись сохранена",
+    "actual": "HTTP 404, запись существует: True",
+    "status": "Пройдено",
+    "evidence": {}
+  },
+  {
+    "scenario": "P-07",
+    "requirement": "ФТ-3",
+    "conditions": "Владелец карточки",
+    "action": "GET /api/athletes/<своя> после попыток клуба А",
+    "expected": "200",
+    "actual": "HTTP 200",
+    "status": "Пройдено",
+    "evidence": {}
+  },
+  {
+    "scenario": "P-08",
+    "requirement": "ФТ-2",
+    "conditions": "Тренер клуба А",
+    "action": "POST /api/athletes",
+    "expected": "403, запись не создана",
+    "actual": "HTTP 403",
+    "status": "Пройдено",
+    "evidence": {}
+  },
+  {
+    "scenario": "P-09",
+    "requirement": "ФТ-2",
+    "conditions": "Клиент клуба А",
+    "action": "GET /api/athletes",
+    "expected": "403",
+    "actual": "HTTP 403",
+    "status": "Пройдено",
+    "evidence": {}
+  },
+  {
+    "scenario": "P-10",
+    "requirement": "НФТ-2",
+    "conditions": "Клуб А, в теле указан клуб Б и роль admin",
+    "action": "POST /api/athletes",
+    "expected": "201, запись создана в клубе А, роль не меняется",
+    "actual": "HTTP 201, club_id=1",
+    "status": "Пройдено",
+    "evidence": {}
+  },
+  {
+    "scenario": "P-11",
+    "requirement": "НФТ-2",
+    "conditions": "Клиент, карточка ребёнка",
+    "action": "PATCH /api/athletes/<ребёнок>",
+    "expected": "403, имя не изменено",
+    "actual": "HTTP 403",
+    "status": "Пройдено",
+    "evidence": {}
+  },
+  {
+    "scenario": "P-12",
+    "requirement": "ФТ-6",
+    "conditions": "Администратор клуба А, PNG 48x48",
+    "action": "POST /api/documents",
+    "expected": "201, файл сохранён в шифротексте",
+    "actual": "HTTP 201, id=1, шифротекст=True",
+    "status": "Пройдено",
+    "evidence": {}
+  },
+  {
+    "scenario": "P-13",
+    "requirement": "ФТ-6, НФТ-2",
+    "conditions": "Клуб Б",
+    "action": "GET /api/documents",
+    "expected": "чужой документ отсутствует",
+    "actual": "HTTP 200, документов 0",
+    "status": "Пройдено",
+    "evidence": {}
+  },
+  {
+    "scenario": "P-14",
+    "requirement": "ФТ-6",
+    "conditions": "Клуб Б",
+    "action": "GET /api/documents/<чужой>/download",
+    "expected": "404",
+    "actual": "HTTP 404",
+    "status": "Пройдено",
+    "evidence": {}
+  },
+  {
+    "scenario": "P-15",
+    "requirement": "ФТ-6",
+    "conditions": "Клуб Б",
+    "action": "DELETE /api/documents/<чужой>",
+    "expected": "404, документ сохранён",
+    "actual": "HTTP 404, документ существует: True",
+    "status": "Пройдено",
+    "evidence": {}
+  },
+  {
+    "scenario": "P-16",
+    "requirement": "ФТ-6",
+    "conditions": "Владелец после попытки удаления",
+    "action": "GET /api/documents/<свой>/download",
+    "expected": "200 и исходные байты",
+    "actual": "HTTP 200, совпадение байтов: True",
+    "status": "Пройдено",
+    "evidence": {}
+  },
+  {
+    "scenario": "P-17",
+    "requirement": "НФТ-4",
+    "conditions": "Членство отозвано при открытой сессии",
+    "action": "GET /api/athletes",
+    "expected": "403",
+    "actual": "HTTP 403",
+    "status": "Пройдено",
+    "evidence": {}
+  },
+  {
+    "scenario": "P-18",
+    "requirement": "НФТ-4",
+    "conditions": "Членство отозвано",
+    "action": "POST /api/login",
+    "expected": "401",
+    "actual": "HTTP 401",
+    "status": "Пройдено",
+    "evidence": {}
+  },
+  {
+    "scenario": "P-19",
+    "requirement": "НФТ-4",
+    "conditions": "Срок сессии истёк",
+    "action": "GET /api/athletes с прежней cookie",
+    "expected": "401",
+    "actual": "HTTP 401",
+    "status": "Пройдено",
+    "evidence": {}
+  },
+  {
+    "scenario": "P-20",
+    "requirement": "ФТ-4",
+    "conditions": "Родитель, две карточки",
+    "action": "GET /api/bookings",
+    "expected": "видны два ребёнка",
+    "actual": "HTTP 200, ids=[1, 2]",
+    "status": "Пройдено",
+    "evidence": {}
+  },
+  {
+    "scenario": "P-21",
+    "requirement": "ФТ-4",
+    "conditions": "Выбран первый ребёнок",
+    "action": "GET /api/bookings?athlete=<child1>",
+    "expected": "200",
+    "actual": "HTTP 200",
+    "status": "Пройдено",
+    "evidence": {}
+  },
+  {
+    "scenario": "P-22",
+    "requirement": "ФТ-4",
+    "conditions": "Запись первого ребёнка",
+    "action": "POST /api/bookings/<тренировка>",
+    "expected": "201, строка в БД",
+    "actual": "HTTP 201, запись=True",
+    "status": "Пройдено",
+    "evidence": {}
+  },
+  {
+    "scenario": "P-23",
+    "requirement": "ФТ-4",
+    "conditions": "Переключение на второго ребёнка",
+    "action": "POST /api/bookings/<тренировка>?athlete=<child2>",
+    "expected": "201, строка в БД",
+    "actual": "HTTP 201, запись=True",
+    "status": "Пройдено",
+    "evidence": {}
+  },
+  {
+    "scenario": "P-24",
+    "requirement": "ФТ-4, НФТ-2",
+    "conditions": "Одноимённая карточка другого ребёнка",
+    "action": "GET /api/bookings?athlete=<чужая>",
+    "expected": "404",
+    "actual": "HTTP 404",
+    "status": "Пройдено",
+    "evidence": {}
+  },
+  {
+    "scenario": "P-25",
+    "requirement": "ФТ-4",
+    "conditions": "Отзыв доступа ко второму ребёнку",
+    "action": "DELETE /api/athletes/<child2>/client-access",
+    "expected": "200, доступ ко второму закрыт, к первому сохранён",
+    "actual": "отзыв HTTP 200, второй 404, первый 200",
+    "status": "Пройдено",
+    "evidence": {}
+  },
+  {
+    "scenario": "P-26",
+    "requirement": "ФТ-5",
+    "conditions": "Тренер клуба А",
+    "action": "GET /api/bookings",
+    "expected": "200, расписание не пустое",
+    "actual": "HTTP 200, занятий 4",
+    "status": "Пройдено",
+    "evidence": {}
+  },
+  {
+    "scenario": "P-27",
+    "requirement": "ФТ-5",
+    "conditions": "Тренер, прошедшее занятие",
+    "action": "POST /api/attendance/<pk>",
+    "expected": "200, отметка сохранена",
+    "actual": "HTTP 200, отметка=True",
+    "status": "Пройдено",
+    "evidence": {}
+  },
+  {
+    "scenario": "P-28",
+    "requirement": "ФТ-7",
+    "conditions": "Абонемент ребёнка",
+    "action": "GET /api/subscriptions",
+    "expected": "200, оплачено 300000 из 450000",
+    "actual": "HTTP 200, данные=[{'id': 1, 'athlete_id': 1, 'athlete__name': 'Смирнов Иван', 'name': 'Испытательный абонемент', 'starts_on': '2026-11-20', 'ends_on': '2026-12-20', 'visit_limit': 8, 'price_minor': 450000, 'paid_minor': 300000, 'used': 1, 'debt_minor': 150000, 'remaining': 7, 'period': 'active'}]",
+    "status": "Пройдено",
+    "evidence": {}
+  },
+  {
+    "scenario": "P-29",
+    "requirement": "ФТ-7, НФТ-2",
+    "conditions": "Клуб Б",
+    "action": "GET /api/subscriptions/<чужой>/entries",
+    "expected": "404",
+    "actual": "HTTP 404",
+    "status": "Пройдено",
+    "evidence": {}
+  }
+]

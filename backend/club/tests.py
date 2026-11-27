@@ -116,7 +116,7 @@ class ClubTests(TestCase):
     @patch("club.marketing.yandex")
     def test_direct_report_parses_goal_and_budgets(self, yandex, campaigns):
         yandex.return_value = (
-            "CampaignId\tCampaignName\tDate\tImpressions\tClicks\tCost\tConversions_42_LYDC\n"
+            "CampaignId\tCampaignName\tDate\tImpressions\tClicks\tCost\tConversions_42_AUTO\n"
             "17\tТестовая\t2026-11-20\t1000\t40\t800.25\t4\n"
             "17\tТестовая\t2026-11-21\t2000\t20\t600.00\t2\n"
         )
@@ -127,7 +127,14 @@ class ClubTests(TestCase):
         self.assertEqual(report["totals"]["ctr"], 2.0)
         self.assertEqual(report["totals"]["cpa"], 233.38)
         self.assertEqual(report["campaigns"][0]["daily_budget"], 100)
-        self.assertIsNone(report["totals"]["cac"])
+        self.assertEqual(yandex.call_args.args[2]["params"]["AttributionModels"], ["AUTO"])
+        self.assertEqual(yandex.call_args.args[2]["params"]["Goals"], ["42"])
+        for key in ("cac", "roas", "romi"):
+            self.assertIsNone(report["totals"][key])
+        from .marketing import ReportError
+        yandex.return_value = yandex.return_value.replace("Conversions_42_AUTO", "Conversions_42_LYDC")
+        with self.assertRaises(ReportError):
+            platform_direct(config, "2026-11-20", "2026-11-21")
 
     @staticmethod
     def settings_key():

@@ -1,0 +1,7 @@
+﻿chromium desktop: LCP cold 144 ms, FCP 96 ms, warm median 40 ms, DCL 77 ms, load 132 ms, cabinet ready cold undefined ms
+chromium tablet: LCP cold 108 ms, FCP 72 ms, warm median 32 ms, DCL 16 ms, load 108 ms, cabinet ready cold undefined ms
+chromium phone: LCP cold 100 ms, FCP 64 ms, warm median 36 ms, DCL 16 ms, load 103 ms, cabinet ready cold undefined ms
+webkit desktop: LCP cold 0 ms, FCP 55 ms, warm median 43 ms, DCL 32 ms, load 121 ms, cabinet ready cold undefined ms
+webkit tablet: LCP cold 0 ms, FCP 45 ms, warm median 41 ms, DCL 24 ms, load 89 ms, cabinet ready cold undefined ms
+webkit phone: LCP cold 0 ms, FCP 39 ms, warm median 28 ms, DCL 25 ms, load 81 ms, cabinet ready cold undefined ms
+saved C:\Users\PS-WORK\.deepai-code\scratch\2026-11-25-310103eb\acc\results\pages.json

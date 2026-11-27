@@ -252,7 +252,7 @@ def platform_direct(config, start, end):
     if config.metrika_goal:
         fields.append("Conversions")
         params["Goals"] = [config.metrika_goal]
-        params["AttributionModels"] = ["LYDC"]
+        params["AttributionModels"] = ["AUTO"]
     report = csv.DictReader(io.StringIO(yandex(DIRECT + "/reports", headers, {"params": params})), delimiter="\t")
     metadata = {}
     offset = 0
@@ -263,7 +263,9 @@ def platform_direct(config, start, end):
         if not offset:
             break
     grouped, timeline = {}, {}
-    leads_column = f"Conversions_{config.metrika_goal}_LYDC"
+    leads_column = f"Conversions_{config.metrika_goal}_AUTO"
+    if config.metrika_goal and leads_column not in (report.fieldnames or []):
+        raise ReportError("В отчёте Директа нет столбца выбранной цели с атрибуцией AUTO.")
     for item in report:
         key = item["CampaignId"]
         day = item["Date"]
@@ -280,7 +282,7 @@ def platform_direct(config, start, end):
             if normalized in at:
                 at[normalized] += amount
         if config.metrika_goal and item.get(leads_column) not in (None, "", "--"):
-            row["leads"] = (row["leads"] or 0) + int(item[leads_column])
+            row["leads"] = (row["leads"] or 0) + float(item[leads_column])
     for key, item in metadata.items():
         budget = item.get("DailyBudget")
         grouped[key] = {"id": key, "name": str(item["Name"])[:200], "cost": 0, "impressions": 0,

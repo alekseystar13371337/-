@@ -1,0 +1,82 @@
+[
+  {
+    "scenario": "F-01",
+    "requirement": "ФТ-6, НФТ-3",
+    "conditions": "PNG 64x64, ClamAV включён",
+    "action": "POST /api/documents",
+    "expected": "201, строка в БД и событие загрузки",
+    "actual": "HTTP 201, документов 2, событий 2",
+    "status": "Пройдено",
+    "evidence": {}
+  },
+  {
+    "scenario": "F-02",
+    "requirement": "ФТ-6, НФТ-3",
+    "conditions": "PDF без активных элементов",
+    "action": "POST /api/documents",
+    "expected": "201, файл принят",
+    "actual": "HTTP 201, принят=True",
+    "status": "Пройдено",
+    "evidence": {}
+  },
+  {
+    "scenario": "F-03",
+    "requirement": "ФТ-6, НФТ-3",
+    "conditions": "PNG обрезан на 60 байт",
+    "action": "POST /api/documents",
+    "expected": "400 от валидатора, строки нет",
+    "actual": "HTTP 400, сообщение: Допустимы обычные PDF без активных элементов, PNG и JPEG.",
+    "status": "Пройдено",
+    "evidence": {}
+  },
+  {
+    "scenario": "F-04",
+    "requirement": "ФТ-6, НФТ-3",
+    "conditions": "PDF без xref и %%EOF",
+    "action": "POST /api/documents",
+    "expected": "400, строки нет",
+    "actual": "HTTP 400",
+    "status": "Пройдено",
+    "evidence": {}
+  },
+  {
+    "scenario": "F-05",
+    "requirement": "ФТ-6, НФТ-3",
+    "conditions": "Текст под именем picture.png",
+    "action": "POST /api/documents",
+    "expected": "400, строки нет",
+    "actual": "HTTP 400",
+    "status": "Пройдено",
+    "evidence": {}
+  },
+  {
+    "scenario": "F-06",
+    "requirement": "ФТ-6, НФТ-3",
+    "conditions": "Сигнатура EICAR под именем PNG",
+    "action": "POST /api/documents",
+    "expected": "400 от ClamAV, строки нет",
+    "actual": "HTTP 400, сообщение: Файл не прошёл антивирусную проверку.",
+    "status": "Пройдено",
+    "evidence": {}
+  },
+  {
+    "scenario": "F-07",
+    "requirement": "ФТ-6, НФТ-3",
+    "conditions": "Пустой файл",
+    "action": "POST /api/documents",
+    "expected": "400, строки нет",
+    "actual": "HTTP 400",
+    "status": "Пройдено",
+    "evidence": {}
+  },
+  {
+    "scenario": "F-08",
+    "requirement": "ФТ-6, НФТ-3",
+    "conditions": "Файл 8 МБ + 8 байт",
+    "action": "POST /api/documents",
+    "expected": "400, строки нет",
+    "actual": "HTTP 400, сообщение: Выберите файл размером до 8 МБ.",
+    "status": "Пройдено",
+    "evidence": {}
+  }
+]

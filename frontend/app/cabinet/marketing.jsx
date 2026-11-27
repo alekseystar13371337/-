@@ -13,8 +13,8 @@ const webKpis = [
 ];
 const adKpis = [
   ["cost","Расходы",2],["daily_budget","Дневные бюджеты",2],["impressions","Показы",0],["clicks","Клики",0],
-  ["ctr","CTR",2,"%"],["cpc","CPC",2],["cpm","CPM",2],["leads","Целевые заявки",0],["cpa","CPA",2],
-  ["cr","Конверсия кликов",2,"%"],["cac","CAC",2],["roas","ROAS",1,"%"],["romi","ROMI",1,"%"],
+  ["ctr","CTR",2,"%"],["cpc","CPC",2],["cpm","CPM",2],["leads","Конверсии цели",2],["cpa","CPA",2],
+  ["cr","Конверсия кликов",2,"%"],["cac","CAC канала",2],["roas","ROAS",1,"%"],["romi","ROMI",1,"%"],
 ];
 const stages = {visit:"Посещение главной",cta:"Нажатие «Подключить клуб»",lead:"Заявка принята"};
 const presets = [["1","Сегодня"],["7","7 дней"],["30","30 дней"],["custom","Свой период"]];
@@ -51,7 +51,7 @@ function Direct({data,demo}) {
   const amount = (key,n,suffix) => suffix || (["cost","daily_budget","cpc","cpm","cpa","cac"].includes(key) && demo ? " ₽" : "");
   return <>
     <div className="metric-grid">{adKpis.map(([key,label,precision,suffix]) => <Metric key={key} label={label} value={format(data.totals[key],precision,amount(key,data.totals[key],suffix))}/>)}</div>
-    <p className="muted">{demo ? "Расходы и доходы для расчётов смоделированы." : "Суммы в валюте аккаунта. Расходы показаны с НДС. CAC, ROAS и ROMI требуют данных об оплаченных подключениях и доходах."}</p>
+    <p className="muted">{demo ? "Расходы и доходы для расчётов смоделированы." : "Суммы в валюте аккаунта. Расходы показаны с НДС. CPA относится к выбранной цели. Для CAC нужны новые плательщики, для ROAS нужны продажи канала за вычетом возвратов, для ROMI также нужны прямые затраты. Без этих данных показатели недоступны."}</p>
     <div className="panel-grid">
       <Card title="Динамика расходов"><Bars items={data.timeline} label={item => dateLabel(item.date)} value={item => item.cost} digits={2}/></Card>
       <Card title="Динамика кликов"><Bars items={data.timeline} label={item => dateLabel(item.date)} value={item => item.clicks} color="teal"/></Card>

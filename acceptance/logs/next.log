@@ -1,0 +1,461 @@
+﻿▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://26.113.72.69:3000
+✓ Ready in 708ms
+✓ Running next.config.mjs took 20ms
+next.cmd : ⨯ Failed to write image to cache 1LEZK_kLwkCFGoZYDHtbyx9QOtHLdsE67wBfUN0S14Q [Error: EPERM: operation not pe
+rmitted, open 'C:\Users\PS-WORK\Desktop\чатгпт\SportAdmin\Сайт\frontend\.next\cache\images\1LEZK_kLwkCFGoZYDHtbyx9QOtHL
+dsE67wBfUN0S14Q\14400.1795819070710.VBQVP8E8kNiwJqARK_Tw_X3gSCVKLncBTLxpp1yAK9s.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp'] {
+строка:1 знак:226
++ ... SABLED='1'; & 'C:\Users\PS-WORK\Desktop\чатгпт\SportAdmin\Сайт\fronte ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (⨯ Failed to wri...liMWQi.webp'] {:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\PS-WORK\\Desktop\\чатгпт\\SportAdmin\\Сайт\\frontend\\.next\\cache\\images\\1LEZK_kLwkCFGoZYDHtbyx9
+QOtHLdsE67wBfUN0S14Q\\14400.1795819070710.VBQVP8E8kNiwJqARK_Tw_X3gSCVKLncBTLxpp1yAK9s.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp
+'
+}
+⨯ Failed to write image to cache 5g1UwdirQDf3gqGzkPK1erG39ORKwL-4BujKYXOW1Kg [Error: EPERM: operation not permitted, op
+en 'C:\Users\PS-WORK\Desktop\чатгпт\SportAdmin\Сайт\frontend\.next\cache\images\5g1UwdirQDf3gqGzkPK1erG39ORKwL-4BujKYXO
+W1Kg\14400.1795819074437.YmF5lMTJcLIuv8osS9IOMt9ecPWouaqJHgcMmWvtqqA.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp'] {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\PS-WORK\\Desktop\\чатгпт\\SportAdmin\\Сайт\\frontend\\.next\\cache\\images\\5g1UwdirQDf3gqGzkPK1erG
+39ORKwL-4BujKYXOW1Kg\\14400.1795819074437.YmF5lMTJcLIuv8osS9IOMt9ecPWouaqJHgcMmWvtqqA.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp
+'
+}
+⨯ Failed to write image to cache 5g1UwdirQDf3gqGzkPK1erG39ORKwL-4BujKYXOW1Kg [Error: EPERM: operation not permitted, op
+en 'C:\Users\PS-WORK\Desktop\чатгпт\SportAdmin\Сайт\frontend\.next\cache\images\5g1UwdirQDf3gqGzkPK1erG39ORKwL-4BujKYXO
+W1Kg\14400.1795819106459.YmF5lMTJcLIuv8osS9IOMt9ecPWouaqJHgcMmWvtqqA.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp'] {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\PS-WORK\\Desktop\\чатгпт\\SportAdmin\\Сайт\\frontend\\.next\\cache\\images\\5g1UwdirQDf3gqGzkPK1erG
+39ORKwL-4BujKYXOW1Kg\\14400.1795819106459.YmF5lMTJcLIuv8osS9IOMt9ecPWouaqJHgcMmWvtqqA.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp
+'
+}
+⨯ Failed to write image to cache 1LEZK_kLwkCFGoZYDHtbyx9QOtHLdsE67wBfUN0S14Q [Error: EPERM: operation not permitted, op
+en 'C:\Users\PS-WORK\Desktop\чатгпт\SportAdmin\Сайт\frontend\.next\cache\images\1LEZK_kLwkCFGoZYDHtbyx9QOtHLdsE67wBfUN0
+S14Q\14400.1795819166650.VBQVP8E8kNiwJqARK_Tw_X3gSCVKLncBTLxpp1yAK9s.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp'] {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\PS-WORK\\Desktop\\чатгпт\\SportAdmin\\Сайт\\frontend\\.next\\cache\\images\\1LEZK_kLwkCFGoZYDHtbyx9
+QOtHLdsE67wBfUN0S14Q\\14400.1795819166650.VBQVP8E8kNiwJqARK_Tw_X3gSCVKLncBTLxpp1yAK9s.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp
+'
+}
+⨯ Failed to write image to cache 5g1UwdirQDf3gqGzkPK1erG39ORKwL-4BujKYXOW1Kg [Error: EPERM: operation not permitted, op
+en 'C:\Users\PS-WORK\Desktop\чатгпт\SportAdmin\Сайт\frontend\.next\cache\images\5g1UwdirQDf3gqGzkPK1erG39ORKwL-4BujKYXO
+W1Kg\14400.1795819170877.YmF5lMTJcLIuv8osS9IOMt9ecPWouaqJHgcMmWvtqqA.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp'] {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\PS-WORK\\Desktop\\чатгпт\\SportAdmin\\Сайт\\frontend\\.next\\cache\\images\\5g1UwdirQDf3gqGzkPK1erG
+39ORKwL-4BujKYXOW1Kg\\14400.1795819170877.YmF5lMTJcLIuv8osS9IOMt9ecPWouaqJHgcMmWvtqqA.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp
+'
+}
+⨯ Failed to write image to cache 5g1UwdirQDf3gqGzkPK1erG39ORKwL-4BujKYXOW1Kg [Error: EPERM: operation not permitted, op
+en 'C:\Users\PS-WORK\Desktop\чатгпт\SportAdmin\Сайт\frontend\.next\cache\images\5g1UwdirQDf3gqGzkPK1erG39ORKwL-4BujKYXO
+W1Kg\14400.1795819174988.YmF5lMTJcLIuv8osS9IOMt9ecPWouaqJHgcMmWvtqqA.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp'] {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\PS-WORK\\Desktop\\чатгпт\\SportAdmin\\Сайт\\frontend\\.next\\cache\\images\\5g1UwdirQDf3gqGzkPK1erG
+39ORKwL-4BujKYXOW1Kg\\14400.1795819174988.YmF5lMTJcLIuv8osS9IOMt9ecPWouaqJHgcMmWvtqqA.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp
+'
+}
+⨯ Failed to write image to cache 1LEZK_kLwkCFGoZYDHtbyx9QOtHLdsE67wBfUN0S14Q [Error: EPERM: operation not permitted, op
+en 'C:\Users\PS-WORK\Desktop\чатгпт\SportAdmin\Сайт\frontend\.next\cache\images\1LEZK_kLwkCFGoZYDHtbyx9QOtHLdsE67wBfUN0
+S14Q\14400.1795819391391.VBQVP8E8kNiwJqARK_Tw_X3gSCVKLncBTLxpp1yAK9s.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp'] {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\PS-WORK\\Desktop\\чатгпт\\SportAdmin\\Сайт\\frontend\\.next\\cache\\images\\1LEZK_kLwkCFGoZYDHtbyx9
+QOtHLdsE67wBfUN0S14Q\\14400.1795819391391.VBQVP8E8kNiwJqARK_Tw_X3gSCVKLncBTLxpp1yAK9s.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp
+'
+}
+⨯ Failed to write image to cache 5g1UwdirQDf3gqGzkPK1erG39ORKwL-4BujKYXOW1Kg [Error: EPERM: operation not permitted, op
+en 'C:\Users\PS-WORK\Desktop\чатгпт\SportAdmin\Сайт\frontend\.next\cache\images\5g1UwdirQDf3gqGzkPK1erG39ORKwL-4BujKYXO
+W1Kg\14400.1795819396325.YmF5lMTJcLIuv8osS9IOMt9ecPWouaqJHgcMmWvtqqA.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp'] {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\PS-WORK\\Desktop\\чатгпт\\SportAdmin\\Сайт\\frontend\\.next\\cache\\images\\5g1UwdirQDf3gqGzkPK1erG
+39ORKwL-4BujKYXOW1Kg\\14400.1795819396325.YmF5lMTJcLIuv8osS9IOMt9ecPWouaqJHgcMmWvtqqA.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp
+'
+}
+⨯ Failed to write image to cache 5g1UwdirQDf3gqGzkPK1erG39ORKwL-4BujKYXOW1Kg [Error: EPERM: operation not permitted, op
+en 'C:\Users\PS-WORK\Desktop\чатгпт\SportAdmin\Сайт\frontend\.next\cache\images\5g1UwdirQDf3gqGzkPK1erG39ORKwL-4BujKYXO
+W1Kg\14400.1795819401172.YmF5lMTJcLIuv8osS9IOMt9ecPWouaqJHgcMmWvtqqA.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp'] {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\PS-WORK\\Desktop\\чатгпт\\SportAdmin\\Сайт\\frontend\\.next\\cache\\images\\5g1UwdirQDf3gqGzkPK1erG
+39ORKwL-4BujKYXOW1Kg\\14400.1795819401172.YmF5lMTJcLIuv8osS9IOMt9ecPWouaqJHgcMmWvtqqA.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp
+'
+}
+⨯ Failed to write image to cache 1LEZK_kLwkCFGoZYDHtbyx9QOtHLdsE67wBfUN0S14Q [Error: EPERM: operation not permitted, op
+en 'C:\Users\PS-WORK\Desktop\чатгпт\SportAdmin\Сайт\frontend\.next\cache\images\1LEZK_kLwkCFGoZYDHtbyx9QOtHLdsE67wBfUN0
+S14Q\14400.1795819588246.VBQVP8E8kNiwJqARK_Tw_X3gSCVKLncBTLxpp1yAK9s.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp'] {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\PS-WORK\\Desktop\\чатгпт\\SportAdmin\\Сайт\\frontend\\.next\\cache\\images\\1LEZK_kLwkCFGoZYDHtbyx9
+QOtHLdsE67wBfUN0S14Q\\14400.1795819588246.VBQVP8E8kNiwJqARK_Tw_X3gSCVKLncBTLxpp1yAK9s.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp
+'
+}
+⨯ Failed to write image to cache 5g1UwdirQDf3gqGzkPK1erG39ORKwL-4BujKYXOW1Kg [Error: EPERM: operation not permitted, op
+en 'C:\Users\PS-WORK\Desktop\чатгпт\SportAdmin\Сайт\frontend\.next\cache\images\5g1UwdirQDf3gqGzkPK1erG39ORKwL-4BujKYXO
+W1Kg\14400.1795819594299.YmF5lMTJcLIuv8osS9IOMt9ecPWouaqJHgcMmWvtqqA.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp'] {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\PS-WORK\\Desktop\\чатгпт\\SportAdmin\\Сайт\\frontend\\.next\\cache\\images\\5g1UwdirQDf3gqGzkPK1erG
+39ORKwL-4BujKYXOW1Kg\\14400.1795819594299.YmF5lMTJcLIuv8osS9IOMt9ecPWouaqJHgcMmWvtqqA.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp
+'
+}
+⨯ Failed to write image to cache 5g1UwdirQDf3gqGzkPK1erG39ORKwL-4BujKYXOW1Kg [Error: EPERM: operation not permitted, op
+en 'C:\Users\PS-WORK\Desktop\чатгпт\SportAdmin\Сайт\frontend\.next\cache\images\5g1UwdirQDf3gqGzkPK1erG39ORKwL-4BujKYXO
+W1Kg\14400.1795819600081.YmF5lMTJcLIuv8osS9IOMt9ecPWouaqJHgcMmWvtqqA.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp'] {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\PS-WORK\\Desktop\\чатгпт\\SportAdmin\\Сайт\\frontend\\.next\\cache\\images\\5g1UwdirQDf3gqGzkPK1erG
+39ORKwL-4BujKYXOW1Kg\\14400.1795819600081.YmF5lMTJcLIuv8osS9IOMt9ecPWouaqJHgcMmWvtqqA.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp
+'
+}
+⨯ Failed to write image to cache 1LEZK_kLwkCFGoZYDHtbyx9QOtHLdsE67wBfUN0S14Q [Error: EPERM: operation not permitted, op
+en 'C:\Users\PS-WORK\Desktop\чатгпт\SportAdmin\Сайт\frontend\.next\cache\images\1LEZK_kLwkCFGoZYDHtbyx9QOtHLdsE67wBfUN0
+S14Q\14400.1795819763798.VBQVP8E8kNiwJqARK_Tw_X3gSCVKLncBTLxpp1yAK9s.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp'] {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\PS-WORK\\Desktop\\чатгпт\\SportAdmin\\Сайт\\frontend\\.next\\cache\\images\\1LEZK_kLwkCFGoZYDHtbyx9
+QOtHLdsE67wBfUN0S14Q\\14400.1795819763798.VBQVP8E8kNiwJqARK_Tw_X3gSCVKLncBTLxpp1yAK9s.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp
+'
+}
+⨯ Failed to write image to cache 5g1UwdirQDf3gqGzkPK1erG39ORKwL-4BujKYXOW1Kg [Error: EPERM: operation not permitted, op
+en 'C:\Users\PS-WORK\Desktop\чатгпт\SportAdmin\Сайт\frontend\.next\cache\images\5g1UwdirQDf3gqGzkPK1erG39ORKwL-4BujKYXO
+W1Kg\14400.1795819768748.YmF5lMTJcLIuv8osS9IOMt9ecPWouaqJHgcMmWvtqqA.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp'] {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\PS-WORK\\Desktop\\чатгпт\\SportAdmin\\Сайт\\frontend\\.next\\cache\\images\\5g1UwdirQDf3gqGzkPK1erG
+39ORKwL-4BujKYXOW1Kg\\14400.1795819768748.YmF5lMTJcLIuv8osS9IOMt9ecPWouaqJHgcMmWvtqqA.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp
+'
+}
+⨯ Failed to write image to cache 5g1UwdirQDf3gqGzkPK1erG39ORKwL-4BujKYXOW1Kg [Error: EPERM: operation not permitted, op
+en 'C:\Users\PS-WORK\Desktop\чатгпт\SportAdmin\Сайт\frontend\.next\cache\images\5g1UwdirQDf3gqGzkPK1erG39ORKwL-4BujKYXO
+W1Kg\14400.1795819773580.YmF5lMTJcLIuv8osS9IOMt9ecPWouaqJHgcMmWvtqqA.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp'] {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\PS-WORK\\Desktop\\чатгпт\\SportAdmin\\Сайт\\frontend\\.next\\cache\\images\\5g1UwdirQDf3gqGzkPK1erG
+39ORKwL-4BujKYXOW1Kg\\14400.1795819773580.YmF5lMTJcLIuv8osS9IOMt9ecPWouaqJHgcMmWvtqqA.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp
+'
+}
+⨯ Failed to write image to cache 1LEZK_kLwkCFGoZYDHtbyx9QOtHLdsE67wBfUN0S14Q [Error: EPERM: operation not permitted, op
+en 'C:\Users\PS-WORK\Desktop\чатгпт\SportAdmin\Сайт\frontend\.next\cache\images\1LEZK_kLwkCFGoZYDHtbyx9QOtHLdsE67wBfUN0
+S14Q\14400.1795819779450.VBQVP8E8kNiwJqARK_Tw_X3gSCVKLncBTLxpp1yAK9s.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp'] {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\PS-WORK\\Desktop\\чатгпт\\SportAdmin\\Сайт\\frontend\\.next\\cache\\images\\1LEZK_kLwkCFGoZYDHtbyx9
+QOtHLdsE67wBfUN0S14Q\\14400.1795819779450.VBQVP8E8kNiwJqARK_Tw_X3gSCVKLncBTLxpp1yAK9s.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp
+'
+}
+⨯ Failed to write image to cache 5g1UwdirQDf3gqGzkPK1erG39ORKwL-4BujKYXOW1Kg [Error: EPERM: operation not permitted, op
+en 'C:\Users\PS-WORK\Desktop\чатгпт\SportAdmin\Сайт\frontend\.next\cache\images\5g1UwdirQDf3gqGzkPK1erG39ORKwL-4BujKYXO
+W1Kg\14400.1795819785329.YmF5lMTJcLIuv8osS9IOMt9ecPWouaqJHgcMmWvtqqA.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp'] {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\PS-WORK\\Desktop\\чатгпт\\SportAdmin\\Сайт\\frontend\\.next\\cache\\images\\5g1UwdirQDf3gqGzkPK1erG
+39ORKwL-4BujKYXOW1Kg\\14400.1795819785329.YmF5lMTJcLIuv8osS9IOMt9ecPWouaqJHgcMmWvtqqA.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp
+'
+}
+⨯ Failed to write image to cache 5g1UwdirQDf3gqGzkPK1erG39ORKwL-4BujKYXOW1Kg [Error: EPERM: operation not permitted, op
+en 'C:\Users\PS-WORK\Desktop\чатгпт\SportAdmin\Сайт\frontend\.next\cache\images\5g1UwdirQDf3gqGzkPK1erG39ORKwL-4BujKYXO
+W1Kg\14400.1795819791188.YmF5lMTJcLIuv8osS9IOMt9ecPWouaqJHgcMmWvtqqA.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp'] {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\PS-WORK\\Desktop\\чатгпт\\SportAdmin\\Сайт\\frontend\\.next\\cache\\images\\5g1UwdirQDf3gqGzkPK1erG
+39ORKwL-4BujKYXOW1Kg\\14400.1795819791188.YmF5lMTJcLIuv8osS9IOMt9ecPWouaqJHgcMmWvtqqA.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp
+'
+}
+⨯ Failed to write image to cache 1LEZK_kLwkCFGoZYDHtbyx9QOtHLdsE67wBfUN0S14Q [Error: EPERM: operation not permitted, op
+en 'C:\Users\PS-WORK\Desktop\чатгпт\SportAdmin\Сайт\frontend\.next\cache\images\1LEZK_kLwkCFGoZYDHtbyx9QOtHLdsE67wBfUN0
+S14Q\14400.1795819908908.VBQVP8E8kNiwJqARK_Tw_X3gSCVKLncBTLxpp1yAK9s.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp'] {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\PS-WORK\\Desktop\\чатгпт\\SportAdmin\\Сайт\\frontend\\.next\\cache\\images\\1LEZK_kLwkCFGoZYDHtbyx9
+QOtHLdsE67wBfUN0S14Q\\14400.1795819908908.VBQVP8E8kNiwJqARK_Tw_X3gSCVKLncBTLxpp1yAK9s.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp
+'
+}
+⨯ Failed to write image to cache 1LEZK_kLwkCFGoZYDHtbyx9QOtHLdsE67wBfUN0S14Q [Error: EPERM: operation not permitted, op
+en 'C:\Users\PS-WORK\Desktop\чатгпт\SportAdmin\Сайт\frontend\.next\cache\images\1LEZK_kLwkCFGoZYDHtbyx9QOtHLdsE67wBfUN0
+S14Q\14400.1795819913403.VBQVP8E8kNiwJqARK_Tw_X3gSCVKLncBTLxpp1yAK9s.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp'] {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\PS-WORK\\Desktop\\чатгпт\\SportAdmin\\Сайт\\frontend\\.next\\cache\\images\\1LEZK_kLwkCFGoZYDHtbyx9
+QOtHLdsE67wBfUN0S14Q\\14400.1795819913403.VBQVP8E8kNiwJqARK_Tw_X3gSCVKLncBTLxpp1yAK9s.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp
+'
+}
+⨯ Failed to write image to cache 1LEZK_kLwkCFGoZYDHtbyx9QOtHLdsE67wBfUN0S14Q [Error: EPERM: operation not permitted, op
+en 'C:\Users\PS-WORK\Desktop\чатгпт\SportAdmin\Сайт\frontend\.next\cache\images\1LEZK_kLwkCFGoZYDHtbyx9QOtHLdsE67wBfUN0
+S14Q\14400.1795819919730.VBQVP8E8kNiwJqARK_Tw_X3gSCVKLncBTLxpp1yAK9s.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp'] {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\PS-WORK\\Desktop\\чатгпт\\SportAdmin\\Сайт\\frontend\\.next\\cache\\images\\1LEZK_kLwkCFGoZYDHtbyx9
+QOtHLdsE67wBfUN0S14Q\\14400.1795819919730.VBQVP8E8kNiwJqARK_Tw_X3gSCVKLncBTLxpp1yAK9s.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp
+'
+}
+⨯ Failed to write image to cache 5g1UwdirQDf3gqGzkPK1erG39ORKwL-4BujKYXOW1Kg [Error: EPERM: operation not permitted, op
+en 'C:\Users\PS-WORK\Desktop\чатгпт\SportAdmin\Сайт\frontend\.next\cache\images\5g1UwdirQDf3gqGzkPK1erG39ORKwL-4BujKYXO
+W1Kg\14400.1795819952142.YmF5lMTJcLIuv8osS9IOMt9ecPWouaqJHgcMmWvtqqA.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp'] {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\PS-WORK\\Desktop\\чатгпт\\SportAdmin\\Сайт\\frontend\\.next\\cache\\images\\5g1UwdirQDf3gqGzkPK1erG
+39ORKwL-4BujKYXOW1Kg\\14400.1795819952142.YmF5lMTJcLIuv8osS9IOMt9ecPWouaqJHgcMmWvtqqA.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp
+'
+}
+⨯ Failed to write image to cache agM6xDGSTLRmD4L72SUij--yJNvn4GNZgSpAZfUE5do [Error: EPERM: operation not permitted, op
+en 'C:\Users\PS-WORK\Desktop\чатгпт\SportAdmin\Сайт\frontend\.next\cache\images\agM6xDGSTLRmD4L72SUij--yJNvn4GNZgSpAZfU
+E5do\14400.1795819956513.pf6k5tWjcsAzh6RbVWChLtJADN9e9oA66PSnxXb5CL8.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp'] {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\PS-WORK\\Desktop\\чатгпт\\SportAdmin\\Сайт\\frontend\\.next\\cache\\images\\agM6xDGSTLRmD4L72SUij--
+yJNvn4GNZgSpAZfUE5do\\14400.1795819956513.pf6k5tWjcsAzh6RbVWChLtJADN9e9oA66PSnxXb5CL8.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp
+'
+}
+⨯ Failed to write image to cache agM6xDGSTLRmD4L72SUij--yJNvn4GNZgSpAZfUE5do [Error: EPERM: operation not permitted, op
+en 'C:\Users\PS-WORK\Desktop\чатгпт\SportAdmin\Сайт\frontend\.next\cache\images\agM6xDGSTLRmD4L72SUij--yJNvn4GNZgSpAZfU
+E5do\14400.1795819962833.pf6k5tWjcsAzh6RbVWChLtJADN9e9oA66PSnxXb5CL8.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp'] {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\PS-WORK\\Desktop\\чатгпт\\SportAdmin\\Сайт\\frontend\\.next\\cache\\images\\agM6xDGSTLRmD4L72SUij--
+yJNvn4GNZgSpAZfUE5do\\14400.1795819962833.pf6k5tWjcsAzh6RbVWChLtJADN9e9oA66PSnxXb5CL8.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp
+'
+}
+⨯ Failed to write image to cache 5g1UwdirQDf3gqGzkPK1erG39ORKwL-4BujKYXOW1Kg [Error: EPERM: operation not permitted, op
+en 'C:\Users\PS-WORK\Desktop\чатгпт\SportAdmin\Сайт\frontend\.next\cache\images\5g1UwdirQDf3gqGzkPK1erG39ORKwL-4BujKYXO
+W1Kg\14400.1795819970944.YmF5lMTJcLIuv8osS9IOMt9ecPWouaqJHgcMmWvtqqA.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp'] {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\PS-WORK\\Desktop\\чатгпт\\SportAdmin\\Сайт\\frontend\\.next\\cache\\images\\5g1UwdirQDf3gqGzkPK1erG
+39ORKwL-4BujKYXOW1Kg\\14400.1795819970944.YmF5lMTJcLIuv8osS9IOMt9ecPWouaqJHgcMmWvtqqA.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp
+'
+}
+⨯ Failed to write image to cache 1LEZK_kLwkCFGoZYDHtbyx9QOtHLdsE67wBfUN0S14Q [Error: EPERM: operation not permitted, op
+en 'C:\Users\PS-WORK\Desktop\чатгпт\SportAdmin\Сайт\frontend\.next\cache\images\1LEZK_kLwkCFGoZYDHtbyx9QOtHLdsE67wBfUN0
+S14Q\14400.1795820039570.VBQVP8E8kNiwJqARK_Tw_X3gSCVKLncBTLxpp1yAK9s.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp'] {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\PS-WORK\\Desktop\\чатгпт\\SportAdmin\\Сайт\\frontend\\.next\\cache\\images\\1LEZK_kLwkCFGoZYDHtbyx9
+QOtHLdsE67wBfUN0S14Q\\14400.1795820039570.VBQVP8E8kNiwJqARK_Tw_X3gSCVKLncBTLxpp1yAK9s.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp
+'
+}
+⨯ Failed to write image to cache 1LEZK_kLwkCFGoZYDHtbyx9QOtHLdsE67wBfUN0S14Q [Error: EPERM: operation not permitted, op
+en 'C:\Users\PS-WORK\Desktop\чатгпт\SportAdmin\Сайт\frontend\.next\cache\images\1LEZK_kLwkCFGoZYDHtbyx9QOtHLdsE67wBfUN0
+S14Q\14400.1795820044095.VBQVP8E8kNiwJqARK_Tw_X3gSCVKLncBTLxpp1yAK9s.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp'] {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\PS-WORK\\Desktop\\чатгпт\\SportAdmin\\Сайт\\frontend\\.next\\cache\\images\\1LEZK_kLwkCFGoZYDHtbyx9
+QOtHLdsE67wBfUN0S14Q\\14400.1795820044095.VBQVP8E8kNiwJqARK_Tw_X3gSCVKLncBTLxpp1yAK9s.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp
+'
+}
+⨯ Failed to write image to cache 1LEZK_kLwkCFGoZYDHtbyx9QOtHLdsE67wBfUN0S14Q [Error: EPERM: operation not permitted, op
+en 'C:\Users\PS-WORK\Desktop\чатгпт\SportAdmin\Сайт\frontend\.next\cache\images\1LEZK_kLwkCFGoZYDHtbyx9QOtHLdsE67wBfUN0
+S14Q\14400.1795820050425.VBQVP8E8kNiwJqARK_Tw_X3gSCVKLncBTLxpp1yAK9s.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp'] {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\PS-WORK\\Desktop\\чатгпт\\SportAdmin\\Сайт\\frontend\\.next\\cache\\images\\1LEZK_kLwkCFGoZYDHtbyx9
+QOtHLdsE67wBfUN0S14Q\\14400.1795820050425.VBQVP8E8kNiwJqARK_Tw_X3gSCVKLncBTLxpp1yAK9s.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp
+'
+}
+⨯ Failed to write image to cache 5g1UwdirQDf3gqGzkPK1erG39ORKwL-4BujKYXOW1Kg [Error: EPERM: operation not permitted, op
+en 'C:\Users\PS-WORK\Desktop\чатгпт\SportAdmin\Сайт\frontend\.next\cache\images\5g1UwdirQDf3gqGzkPK1erG39ORKwL-4BujKYXO
+W1Kg\14400.1795820058093.YmF5lMTJcLIuv8osS9IOMt9ecPWouaqJHgcMmWvtqqA.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp'] {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\PS-WORK\\Desktop\\чатгпт\\SportAdmin\\Сайт\\frontend\\.next\\cache\\images\\5g1UwdirQDf3gqGzkPK1erG
+39ORKwL-4BujKYXOW1Kg\\14400.1795820058093.YmF5lMTJcLIuv8osS9IOMt9ecPWouaqJHgcMmWvtqqA.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp
+'
+}
+⨯ Failed to write image to cache agM6xDGSTLRmD4L72SUij--yJNvn4GNZgSpAZfUE5do [Error: EPERM: operation not permitted, op
+en 'C:\Users\PS-WORK\Desktop\чатгпт\SportAdmin\Сайт\frontend\.next\cache\images\agM6xDGSTLRmD4L72SUij--yJNvn4GNZgSpAZfU
+E5do\14400.1795820062524.pf6k5tWjcsAzh6RbVWChLtJADN9e9oA66PSnxXb5CL8.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp'] {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\PS-WORK\\Desktop\\чатгпт\\SportAdmin\\Сайт\\frontend\\.next\\cache\\images\\agM6xDGSTLRmD4L72SUij--
+yJNvn4GNZgSpAZfUE5do\\14400.1795820062524.pf6k5tWjcsAzh6RbVWChLtJADN9e9oA66PSnxXb5CL8.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp
+'
+}
+⨯ Failed to write image to cache agM6xDGSTLRmD4L72SUij--yJNvn4GNZgSpAZfUE5do [Error: EPERM: operation not permitted, op
+en 'C:\Users\PS-WORK\Desktop\чатгпт\SportAdmin\Сайт\frontend\.next\cache\images\agM6xDGSTLRmD4L72SUij--yJNvn4GNZgSpAZfU
+E5do\14400.1795820068880.pf6k5tWjcsAzh6RbVWChLtJADN9e9oA66PSnxXb5CL8.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp'] {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\PS-WORK\\Desktop\\чатгпт\\SportAdmin\\Сайт\\frontend\\.next\\cache\\images\\agM6xDGSTLRmD4L72SUij--
+yJNvn4GNZgSpAZfUE5do\\14400.1795820068880.pf6k5tWjcsAzh6RbVWChLtJADN9e9oA66PSnxXb5CL8.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp
+'
+}
+⨯ Failed to write image to cache 5g1UwdirQDf3gqGzkPK1erG39ORKwL-4BujKYXOW1Kg [Error: EPERM: operation not permitted, op
+en 'C:\Users\PS-WORK\Desktop\чатгпт\SportAdmin\Сайт\frontend\.next\cache\images\5g1UwdirQDf3gqGzkPK1erG39ORKwL-4BujKYXO
+W1Kg\14400.1795820100962.YmF5lMTJcLIuv8osS9IOMt9ecPWouaqJHgcMmWvtqqA.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp'] {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\PS-WORK\\Desktop\\чатгпт\\SportAdmin\\Сайт\\frontend\\.next\\cache\\images\\5g1UwdirQDf3gqGzkPK1erG
+39ORKwL-4BujKYXOW1Kg\\14400.1795820100962.YmF5lMTJcLIuv8osS9IOMt9ecPWouaqJHgcMmWvtqqA.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp
+'
+}
+⨯ Failed to write image to cache 5g1UwdirQDf3gqGzkPK1erG39ORKwL-4BujKYXOW1Kg [Error: EPERM: operation not permitted, op
+en 'C:\Users\PS-WORK\Desktop\чатгпт\SportAdmin\Сайт\frontend\.next\cache\images\5g1UwdirQDf3gqGzkPK1erG39ORKwL-4BujKYXO
+W1Kg\14400.1795820250227.YmF5lMTJcLIuv8osS9IOMt9ecPWouaqJHgcMmWvtqqA.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp'] {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\PS-WORK\\Desktop\\чатгпт\\SportAdmin\\Сайт\\frontend\\.next\\cache\\images\\5g1UwdirQDf3gqGzkPK1erG
+39ORKwL-4BujKYXOW1Kg\\14400.1795820250227.YmF5lMTJcLIuv8osS9IOMt9ecPWouaqJHgcMmWvtqqA.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp
+'
+}
+⨯ Failed to write image to cache 1LEZK_kLwkCFGoZYDHtbyx9QOtHLdsE67wBfUN0S14Q [Error: EPERM: operation not permitted, op
+en 'C:\Users\PS-WORK\Desktop\чатгпт\SportAdmin\Сайт\frontend\.next\cache\images\1LEZK_kLwkCFGoZYDHtbyx9QOtHLdsE67wBfUN0
+S14Q\14400.1795820316984.VBQVP8E8kNiwJqARK_Tw_X3gSCVKLncBTLxpp1yAK9s.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp'] {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\PS-WORK\\Desktop\\чатгпт\\SportAdmin\\Сайт\\frontend\\.next\\cache\\images\\1LEZK_kLwkCFGoZYDHtbyx9
+QOtHLdsE67wBfUN0S14Q\\14400.1795820316984.VBQVP8E8kNiwJqARK_Tw_X3gSCVKLncBTLxpp1yAK9s.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp
+'
+}
+⨯ Failed to write image to cache 1LEZK_kLwkCFGoZYDHtbyx9QOtHLdsE67wBfUN0S14Q [Error: EPERM: operation not permitted, op
+en 'C:\Users\PS-WORK\Desktop\чатгпт\SportAdmin\Сайт\frontend\.next\cache\images\1LEZK_kLwkCFGoZYDHtbyx9QOtHLdsE67wBfUN0
+S14Q\14400.1795820321475.VBQVP8E8kNiwJqARK_Tw_X3gSCVKLncBTLxpp1yAK9s.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp'] {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\PS-WORK\\Desktop\\чатгпт\\SportAdmin\\Сайт\\frontend\\.next\\cache\\images\\1LEZK_kLwkCFGoZYDHtbyx9
+QOtHLdsE67wBfUN0S14Q\\14400.1795820321475.VBQVP8E8kNiwJqARK_Tw_X3gSCVKLncBTLxpp1yAK9s.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp
+'
+}
+⨯ Failed to write image to cache 1LEZK_kLwkCFGoZYDHtbyx9QOtHLdsE67wBfUN0S14Q [Error: EPERM: operation not permitted, op
+en 'C:\Users\PS-WORK\Desktop\чатгпт\SportAdmin\Сайт\frontend\.next\cache\images\1LEZK_kLwkCFGoZYDHtbyx9QOtHLdsE67wBfUN0
+S14Q\14400.1795820327802.VBQVP8E8kNiwJqARK_Tw_X3gSCVKLncBTLxpp1yAK9s.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp'] {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\PS-WORK\\Desktop\\чатгпт\\SportAdmin\\Сайт\\frontend\\.next\\cache\\images\\1LEZK_kLwkCFGoZYDHtbyx9
+QOtHLdsE67wBfUN0S14Q\\14400.1795820327802.VBQVP8E8kNiwJqARK_Tw_X3gSCVKLncBTLxpp1yAK9s.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp
+'
+}
+⨯ Failed to write image to cache 5g1UwdirQDf3gqGzkPK1erG39ORKwL-4BujKYXOW1Kg [Error: EPERM: operation not permitted, op
+en 'C:\Users\PS-WORK\Desktop\чатгпт\SportAdmin\Сайт\frontend\.next\cache\images\5g1UwdirQDf3gqGzkPK1erG39ORKwL-4BujKYXO
+W1Kg\14400.1795820335861.YmF5lMTJcLIuv8osS9IOMt9ecPWouaqJHgcMmWvtqqA.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp'] {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\PS-WORK\\Desktop\\чатгпт\\SportAdmin\\Сайт\\frontend\\.next\\cache\\images\\5g1UwdirQDf3gqGzkPK1erG
+39ORKwL-4BujKYXOW1Kg\\14400.1795820335861.YmF5lMTJcLIuv8osS9IOMt9ecPWouaqJHgcMmWvtqqA.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp
+'
+}
+⨯ Failed to write image to cache agM6xDGSTLRmD4L72SUij--yJNvn4GNZgSpAZfUE5do [Error: EPERM: operation not permitted, op
+en 'C:\Users\PS-WORK\Desktop\чатгпт\SportAdmin\Сайт\frontend\.next\cache\images\agM6xDGSTLRmD4L72SUij--yJNvn4GNZgSpAZfU
+E5do\14400.1795820340222.pf6k5tWjcsAzh6RbVWChLtJADN9e9oA66PSnxXb5CL8.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp'] {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\PS-WORK\\Desktop\\чатгпт\\SportAdmin\\Сайт\\frontend\\.next\\cache\\images\\agM6xDGSTLRmD4L72SUij--
+yJNvn4GNZgSpAZfUE5do\\14400.1795820340222.pf6k5tWjcsAzh6RbVWChLtJADN9e9oA66PSnxXb5CL8.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp
+'
+}
+⨯ Failed to write image to cache agM6xDGSTLRmD4L72SUij--yJNvn4GNZgSpAZfUE5do [Error: EPERM: operation not permitted, op
+en 'C:\Users\PS-WORK\Desktop\чатгпт\SportAdmin\Сайт\frontend\.next\cache\images\agM6xDGSTLRmD4L72SUij--yJNvn4GNZgSpAZfU
+E5do\14400.1795820346627.pf6k5tWjcsAzh6RbVWChLtJADN9e9oA66PSnxXb5CL8.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp'] {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\PS-WORK\\Desktop\\чатгпт\\SportAdmin\\Сайт\\frontend\\.next\\cache\\images\\agM6xDGSTLRmD4L72SUij--
+yJNvn4GNZgSpAZfUE5do\\14400.1795820346627.pf6k5tWjcsAzh6RbVWChLtJADN9e9oA66PSnxXb5CL8.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp
+'
+}
+⨯ Failed to write image to cache 1LEZK_kLwkCFGoZYDHtbyx9QOtHLdsE67wBfUN0S14Q [Error: EPERM: operation not permitted, op
+en 'C:\Users\PS-WORK\Desktop\чатгпт\SportAdmin\Сайт\frontend\.next\cache\images\1LEZK_kLwkCFGoZYDHtbyx9QOtHLdsE67wBfUN0
+S14Q\14400.1795820409369.VBQVP8E8kNiwJqARK_Tw_X3gSCVKLncBTLxpp1yAK9s.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp'] {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\PS-WORK\\Desktop\\чатгпт\\SportAdmin\\Сайт\\frontend\\.next\\cache\\images\\1LEZK_kLwkCFGoZYDHtbyx9
+QOtHLdsE67wBfUN0S14Q\\14400.1795820409369.VBQVP8E8kNiwJqARK_Tw_X3gSCVKLncBTLxpp1yAK9s.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp
+'
+}
+⨯ Failed to write image to cache 5g1UwdirQDf3gqGzkPK1erG39ORKwL-4BujKYXOW1Kg [Error: EPERM: operation not permitted, op
+en 'C:\Users\PS-WORK\Desktop\чатгпт\SportAdmin\Сайт\frontend\.next\cache\images\5g1UwdirQDf3gqGzkPK1erG39ORKwL-4BujKYXO
+W1Kg\14400.1795820414648.YmF5lMTJcLIuv8osS9IOMt9ecPWouaqJHgcMmWvtqqA.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp'] {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\PS-WORK\\Desktop\\чатгпт\\SportAdmin\\Сайт\\frontend\\.next\\cache\\images\\5g1UwdirQDf3gqGzkPK1erG
+39ORKwL-4BujKYXOW1Kg\\14400.1795820414648.YmF5lMTJcLIuv8osS9IOMt9ecPWouaqJHgcMmWvtqqA.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp
+'
+}
+⨯ Failed to write image to cache 5g1UwdirQDf3gqGzkPK1erG39ORKwL-4BujKYXOW1Kg [Error: EPERM: operation not permitted, op
+en 'C:\Users\PS-WORK\Desktop\чатгпт\SportAdmin\Сайт\frontend\.next\cache\images\5g1UwdirQDf3gqGzkPK1erG39ORKwL-4BujKYXO
+W1Kg\14400.1795820419848.YmF5lMTJcLIuv8osS9IOMt9ecPWouaqJHgcMmWvtqqA.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp'] {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\PS-WORK\\Desktop\\чатгпт\\SportAdmin\\Сайт\\frontend\\.next\\cache\\images\\5g1UwdirQDf3gqGzkPK1erG
+39ORKwL-4BujKYXOW1Kg\\14400.1795820419848.YmF5lMTJcLIuv8osS9IOMt9ecPWouaqJHgcMmWvtqqA.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp
+'
+}
+⨯ Failed to write image to cache 1LEZK_kLwkCFGoZYDHtbyx9QOtHLdsE67wBfUN0S14Q [Error: EPERM: operation not permitted, op
+en 'C:\Users\PS-WORK\Desktop\чатгпт\SportAdmin\Сайт\frontend\.next\cache\images\1LEZK_kLwkCFGoZYDHtbyx9QOtHLdsE67wBfUN0
+S14Q\14400.1795820425257.VBQVP8E8kNiwJqARK_Tw_X3gSCVKLncBTLxpp1yAK9s.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp'] {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\PS-WORK\\Desktop\\чатгпт\\SportAdmin\\Сайт\\frontend\\.next\\cache\\images\\1LEZK_kLwkCFGoZYDHtbyx9
+QOtHLdsE67wBfUN0S14Q\\14400.1795820425257.VBQVP8E8kNiwJqARK_Tw_X3gSCVKLncBTLxpp1yAK9s.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp
+'
+}
+⨯ Failed to write image to cache 5g1UwdirQDf3gqGzkPK1erG39ORKwL-4BujKYXOW1Kg [Error: EPERM: operation not permitted, op
+en 'C:\Users\PS-WORK\Desktop\чатгпт\SportAdmin\Сайт\frontend\.next\cache\images\5g1UwdirQDf3gqGzkPK1erG39ORKwL-4BujKYXO
+W1Kg\14400.1795820431565.YmF5lMTJcLIuv8osS9IOMt9ecPWouaqJHgcMmWvtqqA.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp'] {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\PS-WORK\\Desktop\\чатгпт\\SportAdmin\\Сайт\\frontend\\.next\\cache\\images\\5g1UwdirQDf3gqGzkPK1erG
+39ORKwL-4BujKYXOW1Kg\\14400.1795820431565.YmF5lMTJcLIuv8osS9IOMt9ecPWouaqJHgcMmWvtqqA.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp
+'
+}
+⨯ Failed to write image to cache 5g1UwdirQDf3gqGzkPK1erG39ORKwL-4BujKYXOW1Kg [Error: EPERM: operation not permitted, op
+en 'C:\Users\PS-WORK\Desktop\чатгпт\SportAdmin\Сайт\frontend\.next\cache\images\5g1UwdirQDf3gqGzkPK1erG39ORKwL-4BujKYXO
+W1Kg\14400.1795820437444.YmF5lMTJcLIuv8osS9IOMt9ecPWouaqJHgcMmWvtqqA.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp'] {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\PS-WORK\\Desktop\\чатгпт\\SportAdmin\\Сайт\\frontend\\.next\\cache\\images\\5g1UwdirQDf3gqGzkPK1erG
+39ORKwL-4BujKYXOW1Kg\\14400.1795820437444.YmF5lMTJcLIuv8osS9IOMt9ecPWouaqJHgcMmWvtqqA.Vy8iMTk1MTAtMWEyMTRiODliMWQi.webp
+'
+}

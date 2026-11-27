@@ -1,0 +1,39 @@
+{
+  "clubs": {
+    "a": 1,
+    "b": 2,
+    "c": 3
+  },
+  "users": {
+    "platform": 1,
+    "admin_a": 2,
+    "coach_a": 3,
+    "parent_a": 4,
+    "client_a": 5,
+    "admin_b": 6
+  },
+  "groups": {
+    "a1": 1,
+    "a2": 2,
+    "a3": 3,
+    "b1": 4
+  },
+  "athletes": {
+    "child1": 1,
+    "child2": 2,
+    "stranger": 3,
+    "other": 4,
+    "foreign": 5,
+    "race_a": 6,
+    "race_b": 7
+  },
+  "trainings": {
+    "a1": 1,
+    "a2": 2,
+    "a3": 3,
+    "b1": 4
+  },
+  "past_training": 5,
+  "subscription": 1,
+  "password": "Acceptance2026!Pass"
+}

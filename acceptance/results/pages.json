@@ -1,0 +1,728 @@
+[
+  {
+    "engine": "chromium",
+    "viewport": "desktop",
+    "rows": [
+      {
+        "page": "home",
+        "state": "cold",
+        "lcp": 144,
+        "fcp": 96,
+        "dcl": 77,
+        "load": 132,
+        "ttfb": 7,
+        "transfer": 235113,
+        "requests": 12
+      },
+      {
+        "page": "home",
+        "state": "warm",
+        "lcp": 40,
+        "fcp": 40,
+        "dcl": 10,
+        "load": 37,
+        "ttfb": 3,
+        "transfer": 868,
+        "requests": 12
+      },
+      {
+        "page": "home",
+        "state": "warm",
+        "lcp": 40,
+        "fcp": 40,
+        "dcl": 10,
+        "load": 28,
+        "ttfb": 2,
+        "transfer": 868,
+        "requests": 12
+      },
+      {
+        "page": "home",
+        "state": "warm",
+        "lcp": 40,
+        "fcp": 40,
+        "dcl": 9,
+        "load": 27,
+        "ttfb": 2,
+        "transfer": 868,
+        "requests": 12
+      },
+      {
+        "page": "home",
+        "state": "warm",
+        "lcp": 40,
+        "fcp": 40,
+        "dcl": 11,
+        "load": 29,
+        "ttfb": 2,
+        "transfer": 868,
+        "requests": 12
+      },
+      {
+        "page": "cabinet",
+        "state": "cold",
+        "ready": 276,
+        "lcp": 180,
+        "fcp": 40,
+        "dcl": 18,
+        "load": 76,
+        "ttfb": 4,
+        "transfer": 241271,
+        "requests": 30
+      },
+      {
+        "page": "cabinet",
+        "state": "warm",
+        "ready": 165,
+        "lcp": 88,
+        "fcp": 24,
+        "dcl": 8,
+        "load": 25,
+        "ttfb": 2,
+        "transfer": 19359,
+        "requests": 30
+      },
+      {
+        "page": "cabinet",
+        "state": "warm",
+        "ready": 155,
+        "lcp": 56,
+        "fcp": 20,
+        "dcl": 8,
+        "load": 16,
+        "ttfb": 2,
+        "transfer": 19362,
+        "requests": 30
+      },
+      {
+        "page": "cabinet",
+        "state": "warm",
+        "ready": 171,
+        "lcp": 88,
+        "fcp": 24,
+        "dcl": 9,
+        "load": 18,
+        "ttfb": 3,
+        "transfer": 19356,
+        "requests": 30
+      },
+      {
+        "page": "cabinet",
+        "state": "warm",
+        "ready": 155,
+        "lcp": 72,
+        "fcp": 20,
+        "dcl": 10,
+        "load": 19,
+        "ttfb": 3,
+        "transfer": 19354,
+        "requests": 30
+      }
+    ]
+  },
+  {
+    "engine": "chromium",
+    "viewport": "tablet",
+    "rows": [
+      {
+        "page": "home",
+        "state": "cold",
+        "lcp": 108,
+        "fcp": 72,
+        "dcl": 16,
+        "load": 108,
+        "ttfb": 3,
+        "transfer": 230005,
+        "requests": 12
+      },
+      {
+        "page": "home",
+        "state": "warm",
+        "lcp": 36,
+        "fcp": 36,
+        "dcl": 10,
+        "load": 38,
+        "ttfb": 3,
+        "transfer": 868,
+        "requests": 12
+      },
+      {
+        "page": "home",
+        "state": "warm",
+        "lcp": 28,
+        "fcp": 28,
+        "dcl": 10,
+        "load": 27,
+        "ttfb": 3,
+        "transfer": 868,
+        "requests": 12
+      },
+      {
+        "page": "home",
+        "state": "warm",
+        "lcp": 32,
+        "fcp": 32,
+        "dcl": 10,
+        "load": 32,
+        "ttfb": 2,
+        "transfer": 868,
+        "requests": 12
+      },
+      {
+        "page": "home",
+        "state": "warm",
+        "lcp": 24,
+        "fcp": 24,
+        "dcl": 9,
+        "load": 26,
+        "ttfb": 2,
+        "transfer": 868,
+        "requests": 12
+      },
+      {
+        "page": "cabinet",
+        "state": "cold",
+        "ready": 274,
+        "lcp": 276,
+        "fcp": 40,
+        "dcl": 35,
+        "load": 74,
+        "ttfb": 4,
+        "transfer": 230535,
+        "requests": 21
+      },
+      {
+        "page": "cabinet",
+        "state": "warm",
+        "ready": 173,
+        "lcp": 132,
+        "fcp": 24,
+        "dcl": 10,
+        "load": 29,
+        "ttfb": 2,
+        "transfer": 8626,
+        "requests": 21
+      },
+      {
+        "page": "cabinet",
+        "state": "warm",
+        "ready": 146,
+        "lcp": 148,
+        "fcp": 24,
+        "dcl": 9,
+        "load": 19,
+        "ttfb": 2,
+        "transfer": 8627,
+        "requests": 21
+      },
+      {
+        "page": "cabinet",
+        "state": "warm",
+        "ready": 147,
+        "lcp": 156,
+        "fcp": 24,
+        "dcl": 9,
+        "load": 19,
+        "ttfb": 2,
+        "transfer": 8632,
+        "requests": 21
+      },
+      {
+        "page": "cabinet",
+        "state": "warm",
+        "ready": 143,
+        "lcp": 140,
+        "fcp": 24,
+        "dcl": 10,
+        "load": 19,
+        "ttfb": 3,
+        "transfer": 8626,
+        "requests": 21
+      }
+    ]
+  },
+  {
+    "engine": "chromium",
+    "viewport": "phone",
+    "rows": [
+      {
+        "page": "home",
+        "state": "cold",
+        "lcp": 100,
+        "fcp": 64,
+        "dcl": 16,
+        "load": 103,
+        "ttfb": 3,
+        "transfer": 230005,
+        "requests": 12
+      },
+      {
+        "page": "home",
+        "state": "warm",
+        "lcp": 32,
+        "fcp": 32,
+        "dcl": 12,
+        "load": 41,
+        "ttfb": 3,
+        "transfer": 868,
+        "requests": 12
+      },
+      {
+        "page": "home",
+        "state": "warm",
+        "lcp": 40,
+        "fcp": 40,
+        "dcl": 9,
+        "load": 26,
+        "ttfb": 2,
+        "transfer": 868,
+        "requests": 12
+      },
+      {
+        "page": "home",
+        "state": "warm",
+        "lcp": 36,
+        "fcp": 36,
+        "dcl": 9,
+        "load": 30,
+        "ttfb": 2,
+        "transfer": 868,
+        "requests": 12
+      },
+      {
+        "page": "home",
+        "state": "warm",
+        "lcp": 36,
+        "fcp": 36,
+        "dcl": 10,
+        "load": 28,
+        "ttfb": 3,
+        "transfer": 868,
+        "requests": 12
+      },
+      {
+        "page": "cabinet",
+        "state": "cold",
+        "ready": 297,
+        "lcp": 196,
+        "fcp": 40,
+        "dcl": 39,
+        "load": 81,
+        "ttfb": 4,
+        "transfer": 230536,
+        "requests": 21
+      },
+      {
+        "page": "cabinet",
+        "state": "warm",
+        "ready": 145,
+        "lcp": 88,
+        "fcp": 24,
+        "dcl": 8,
+        "load": 25,
+        "ttfb": 2,
+        "transfer": 8629,
+        "requests": 21
+      },
+      {
+        "page": "cabinet",
+        "state": "warm",
+        "ready": 155,
+        "lcp": 56,
+        "fcp": 20,
+        "dcl": 9,
+        "load": 19,
+        "ttfb": 3,
+        "transfer": 8629,
+        "requests": 21
+      },
+      {
+        "page": "cabinet",
+        "state": "warm",
+        "ready": 138,
+        "lcp": 84,
+        "fcp": 20,
+        "dcl": 9,
+        "load": 17,
+        "ttfb": 2,
+        "transfer": 8626,
+        "requests": 21
+      },
+      {
+        "page": "cabinet",
+        "state": "warm",
+        "ready": 134,
+        "lcp": 68,
+        "fcp": 20,
+        "dcl": 9,
+        "load": 17,
+        "ttfb": 2,
+        "transfer": 8632,
+        "requests": 21
+      }
+    ]
+  },
+  {
+    "engine": "webkit",
+    "viewport": "desktop",
+    "rows": [
+      {
+        "page": "home",
+        "state": "cold",
+        "lcp": 0,
+        "fcp": 55,
+        "dcl": 32,
+        "load": 121,
+        "ttfb": 5,
+        "transfer": 209305,
+        "requests": 12
+      },
+      {
+        "page": "home",
+        "state": "warm",
+        "lcp": 0,
+        "fcp": 71,
+        "dcl": 21,
+        "load": 67,
+        "ttfb": 2,
+        "transfer": 5702,
+        "requests": 12
+      },
+      {
+        "page": "home",
+        "state": "warm",
+        "lcp": 0,
+        "fcp": 49,
+        "dcl": 21,
+        "load": 48,
+        "ttfb": 2,
+        "transfer": 5702,
+        "requests": 12
+      },
+      {
+        "page": "home",
+        "state": "warm",
+        "lcp": 0,
+        "fcp": 57,
+        "dcl": 23,
+        "load": 56,
+        "ttfb": 2,
+        "transfer": 5702,
+        "requests": 12
+      },
+      {
+        "page": "home",
+        "state": "warm",
+        "lcp": 0,
+        "fcp": 54,
+        "dcl": 24,
+        "load": 53,
+        "ttfb": 3,
+        "transfer": 5702,
+        "requests": 12
+      },
+      {
+        "page": "cabinet",
+        "state": "cold",
+        "ready": 434,
+        "lcp": 0,
+        "fcp": 38,
+        "dcl": 30,
+        "load": 105,
+        "ttfb": 4,
+        "transfer": 241268,
+        "requests": 30
+      },
+      {
+        "page": "cabinet",
+        "state": "warm",
+        "ready": 230,
+        "lcp": 0,
+        "fcp": 21,
+        "dcl": 13,
+        "load": 35,
+        "ttfb": 1,
+        "transfer": 21961,
+        "requests": 30
+      },
+      {
+        "page": "cabinet",
+        "state": "warm",
+        "ready": 241,
+        "lcp": 0,
+        "fcp": 43,
+        "dcl": 14,
+        "load": 32,
+        "ttfb": 1,
+        "transfer": 21957,
+        "requests": 30
+      },
+      {
+        "page": "cabinet",
+        "state": "warm",
+        "ready": 226,
+        "lcp": 0,
+        "fcp": 43,
+        "dcl": 15,
+        "load": 32,
+        "ttfb": 1,
+        "transfer": 21953,
+        "requests": 30
+      },
+      {
+        "page": "cabinet",
+        "state": "warm",
+        "ready": 268,
+        "lcp": 0,
+        "fcp": 44,
+        "dcl": 14,
+        "load": 31,
+        "ttfb": 1,
+        "transfer": 21957,
+        "requests": 30
+      }
+    ]
+  },
+  {
+    "engine": "webkit",
+    "viewport": "tablet",
+    "rows": [
+      {
+        "page": "home",
+        "state": "cold",
+        "lcp": 0,
+        "fcp": 45,
+        "dcl": 24,
+        "load": 89,
+        "ttfb": 4,
+        "transfer": 209305,
+        "requests": 12
+      },
+      {
+        "page": "home",
+        "state": "warm",
+        "lcp": 0,
+        "fcp": 30,
+        "dcl": 15,
+        "load": 48,
+        "ttfb": 2,
+        "transfer": 5702,
+        "requests": 12
+      },
+      {
+        "page": "home",
+        "state": "warm",
+        "lcp": 0,
+        "fcp": 49,
+        "dcl": 15,
+        "load": 48,
+        "ttfb": 2,
+        "transfer": 5702,
+        "requests": 12
+      },
+      {
+        "page": "home",
+        "state": "warm",
+        "lcp": 0,
+        "fcp": 56,
+        "dcl": 15,
+        "load": 54,
+        "ttfb": 2,
+        "transfer": 5702,
+        "requests": 12
+      },
+      {
+        "page": "home",
+        "state": "warm",
+        "lcp": 0,
+        "fcp": 58,
+        "dcl": 16,
+        "load": 56,
+        "ttfb": 1,
+        "transfer": 5702,
+        "requests": 12
+      },
+      {
+        "page": "cabinet",
+        "state": "cold",
+        "ready": 293,
+        "lcp": 0,
+        "fcp": 31,
+        "dcl": 24,
+        "load": 81,
+        "ttfb": 4,
+        "transfer": 230529,
+        "requests": 21
+      },
+      {
+        "page": "cabinet",
+        "state": "warm",
+        "ready": 225,
+        "lcp": 0,
+        "fcp": 23,
+        "dcl": 15,
+        "load": 31,
+        "ttfb": 2,
+        "transfer": 11225,
+        "requests": 21
+      },
+      {
+        "page": "cabinet",
+        "state": "warm",
+        "ready": 268,
+        "lcp": 0,
+        "fcp": 45,
+        "dcl": 19,
+        "load": 44,
+        "ttfb": 2,
+        "transfer": 11226,
+        "requests": 21
+      },
+      {
+        "page": "cabinet",
+        "state": "warm",
+        "ready": 266,
+        "lcp": 0,
+        "fcp": 41,
+        "dcl": 15,
+        "load": 41,
+        "ttfb": 2,
+        "transfer": 11225,
+        "requests": 21
+      },
+      {
+        "page": "cabinet",
+        "state": "warm",
+        "ready": 255,
+        "lcp": 0,
+        "fcp": 43,
+        "dcl": 15,
+        "load": 42,
+        "ttfb": 3,
+        "transfer": 11225,
+        "requests": 21
+      }
+    ]
+  },
+  {
+    "engine": "webkit",
+    "viewport": "phone",
+    "rows": [
+      {
+        "page": "home",
+        "state": "cold",
+        "lcp": 0,
+        "fcp": 39,
+        "dcl": 25,
+        "load": 81,
+        "ttfb": 3,
+        "transfer": 209305,
+        "requests": 12
+      },
+      {
+        "page": "home",
+        "state": "warm",
+        "lcp": 0,
+        "fcp": 17,
+        "dcl": 14,
+        "load": 50,
+        "ttfb": 1,
+        "transfer": 5702,
+        "requests": 12
+      },
+      {
+        "page": "home",
+        "state": "warm",
+        "lcp": 0,
+        "fcp": 41,
+        "dcl": 14,
+        "load": 39,
+        "ttfb": 1,
+        "transfer": 5702,
+        "requests": 12
+      },
+      {
+        "page": "home",
+        "state": "warm",
+        "lcp": 0,
+        "fcp": 28,
+        "dcl": 16,
+        "load": 56,
+        "ttfb": 1,
+        "transfer": 5702,
+        "requests": 12
+      },
+      {
+        "page": "home",
+        "state": "warm",
+        "lcp": 0,
+        "fcp": 44,
+        "dcl": 14,
+        "load": 58,
+        "ttfb": 1,
+        "transfer": 5702,
+        "requests": 12
+      },
+      {
+        "page": "cabinet",
+        "state": "cold",
+        "ready": 332,
+        "lcp": 0,
+        "fcp": 29,
+        "dcl": 21,
+        "load": 75,
+        "ttfb": 3,
+        "transfer": 230534,
+        "requests": 21
+      },
+      {
+        "page": "cabinet",
+        "state": "warm",
+        "ready": 264,
+        "lcp": 0,
+        "fcp": 23,
+        "dcl": 15,
+        "load": 40,
+        "ttfb": 1,
+        "transfer": 11224,
+        "requests": 21
+      },
+      {
+        "page": "cabinet",
+        "state": "warm",
+        "ready": 241,
+        "lcp": 0,
+        "fcp": 34,
+        "dcl": 15,
+        "load": 34,
+        "ttfb": 1,
+        "transfer": 11226,
+        "requests": 21
+      },
+      {
+        "page": "cabinet",
+        "state": "warm",
+        "ready": 309,
+        "lcp": 0,
+        "fcp": 70,
+        "dcl": 24,
+        "load": 69,
+        "ttfb": 2,
+        "transfer": 11223,
+        "requests": 21
+      },
+      {
+        "page": "cabinet",
+        "state": "warm",
+        "ready": 290,
+        "lcp": 0,
+        "fcp": 47,
+        "dcl": 24,
+        "load": 46,
+        "ttfb": 2,
+        "transfer": 11223,
+        "requests": 21
+      }
+    ]
+  }
+]

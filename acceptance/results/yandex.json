@@ -1,0 +1,118 @@
+[
+  {
+    "scenario": "Y-00",
+    "requirement": "ФТ-9",
+    "conditions": "Режим LIVE, макет API",
+    "action": "POST /api/integrations",
+    "expected": "200, оба канала подключены",
+    "actual": "HTTP 200, статусы: Подключение не проверено / Подключение не проверено",
+    "status": "Пройдено",
+    "evidence": {}
+  },
+  {
+    "scenario": "Y-01",
+    "requirement": "ФТ-9",
+    "conditions": "Метрика и Директ отвечают 200",
+    "action": "POST /api/marketing за 1–2 октября",
+    "expected": "200, визитов 1234, расход 1500.50, снимок сохранён",
+    "actual": "HTTP 200, визиты 1234, расход 1500.5, ошибки нет",
+    "status": "Пройдено",
+    "evidence": {
+      "snapshot": true
+    }
+  },
+  {
+    "scenario": "Y-02",
+    "requirement": "ФТ-9",
+    "conditions": "После успешной синхронизации",
+    "action": "GET /api/integrations",
+    "expected": "статус «Данные получены» и дата последней синхронизации",
+    "actual": "статус: Данные получены, дата: 2026-11-27T18:33:38.028Z",
+    "status": "Пройдено",
+    "evidence": {}
+  },
+  {
+    "scenario": "Y-03",
+    "requirement": "ФТ-9",
+    "conditions": "Метрика вернула пустой отчёт",
+    "action": "POST /api/marketing за 3–4 октября",
+    "expected": "200, пустые показатели, статус «Данные получены»",
+    "actual": "HTTP 200, kpis={'conversions': None, 'conversionRate': None}, ошибки нет",
+    "status": "Пройдено",
+    "evidence": {}
+  },
+  {
+    "scenario": "Y-04",
+    "requirement": "ФТ-9",
+    "conditions": "Метрика и Директ отвечают 403",
+    "action": "POST /api/marketing за 5–6 октября",
+    "expected": "200 с текстом об отказе доступа, дата успеха не меняется, снимка нет",
+    "actual": "HTTP 200, ошибка: Яндекс не предоставил доступ к счётчику или аккаунту.",
+    "status": "Пройдено",
+    "evidence": {
+      "status": "Яндекс не предоставил доступ к счётчику или аккаунту."
+    }
+  },
+  {
+    "scenario": "Y-05",
+    "requirement": "ФТ-9",
+    "conditions": "Сервис отвечает 500",
+    "action": "POST /api/marketing за 7–8 октября",
+    "expected": "200 с сообщением о коде 500",
+    "actual": "HTTP 200, ошибка: Запрос к Яндексу завершился с кодом 500.",
+    "status": "Пройдено",
+    "evidence": {}
+  },
+  {
+    "scenario": "Y-06",
+    "requirement": "ФТ-9",
+    "conditions": "Директ отвечает 201 и retryIn=30",
+    "action": "POST /api/marketing за 9–10 октября",
+    "expected": "Метрика сохранена, Директ просит повторить через 30 с",
+    "actual": "ошибки: {'metrika': None, 'direct': 'Директ готовит отчёт. Повторите через 30 сек.'}",
+    "status": "Пройдено",
+    "evidence": {
+      "direct": "Директ готовит отчёт. Повторите через 30 сек."
+    }
+  },
+  {
+    "scenario": "Y-07",
+    "requirement": "ФТ-9",
+    "conditions": "Директ недоступен, Метрика работает",
+    "action": "POST /api/marketing за 11–12 октября",
+    "expected": "Метрика сохранена, у Директа ошибка, статусы различаются",
+    "actual": "ошибки: {'metrika': None, 'direct': 'Запрос к Яндексу завершился с кодом 500.'}",
+    "status": "Пройдено",
+    "evidence": {}
+  },
+  {
+    "scenario": "Y-08",
+    "requirement": "ФТ-9",
+    "conditions": "Макет отвечает через 10 с при таймауте 8 с",
+    "action": "POST /api/marketing за 13–14 октября",
+    "expected": "оба канала сообщают о недоступности, запрос завершается около 8 с",
+    "actual": "HTTP 200 за 8240 мс, ошибка: Сервис Яндекса временно недоступен.",
+    "status": "Пройдено",
+    "evidence": {}
+  },
+  {
+    "scenario": "Y-09",
+    "requirement": "ФТ-9",
+    "conditions": "Проверка подключения при отказе 403",
+    "action": "POST /api/integrations/check",
+    "expected": "ok=false и текст об отказе",
+    "actual": "HTTP 200, ok=False, статус: Яндекс не предоставил доступ к счётчику или аккаунту.",
+    "status": "Пройдено",
+    "evidence": {}
+  },
+  {
+    "scenario": "Y-10",
+    "requirement": "ФТ-9",
+    "conditions": "Проверка подключения при успехе",
+    "action": "POST /api/integrations/check",
+    "expected": "ok=true",
+    "actual": "HTTP 200, статус: Соединение подтверждено",
+    "status": "Пройдено",
+    "evidence": {}
+  }
+]

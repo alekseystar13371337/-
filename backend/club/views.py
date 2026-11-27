@@ -191,6 +191,11 @@ def resource(request, key, pk=None):
     if request.method == "GET":
         ids = [model._meta.get_field(field).attname for field in fields]
         lookups = {"groups": ("coach__name",), "athletes": ("group__name",), "trainings": ("group__name",)}
+        if pk is not None:
+            rows = list(query.filter(pk=pk).values("id", *ids, *lookups.get(key, ())))
+            if not rows:
+                raise ApiError("Запись не найдена.", 404)
+            return JsonResponse({"item": rows[0]})
         return JsonResponse({"items": list(query.order_by(sort, "pk").values("id", *ids, *lookups.get(key, ()))[:500])})
     if request.member.role != "admin":
         raise ApiError("Недостаточно прав.", 403)

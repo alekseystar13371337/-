@@ -1,0 +1,64 @@
+{
+  "runs": [
+    {
+      "engine": "chrome",
+      "viewport": "1440x900",
+      "steps": [
+        {
+          "name": "главная открыта",
+          "ok": true,
+          "note": "Спорт-Админ.РФ · Управление спортивным клубом"
+        },
+        {
+          "name": "меню на главной",
+          "ok": true,
+          "note": "кнопка меню не требуется"
+        },
+        {
+          "name": "регистрация",
+          "ok": true,
+          "note": "http://127.0.0.1:3000/cabinet/my-clubs"
+        },
+        {
+          "name": "переключение ребёнка",
+          "ok": true,
+          "note": "вариантов 2"
+        },
+        {
+          "name": "запись на тренировку",
+          "ok": true,
+          "note": "Вы записаны на тренировку."
+        },
+        {
+          "name": "отмена записи",
+          "ok": true,
+          "note": ""
+        },
+        {
+          "name": "таблица спортсменов",
+          "ok": true,
+          "note": "строк 6"
+        },
+        {
+          "name": "загрузка документа",
+          "ok": false,
+          "note": "В демо используйте только вымышленные документы. | Допустимы обычные PDF без активных элем"
+        }
+      ]
+    }
+  ],
+  "defects": [
+    {
+      "engine": "chrome",
+      "viewport": "tablet",
+      "action": "сценарий",
+      "actual": "locator.click: Timeout 30000ms exceeded."
+    },
+    {
+      "engine": "chrome",
+      "viewport": "phone",
+      "action": "сценарий",
+      "actual": "locator.click: Timeout 30000ms exceeded."
+    }
+  ]
+}

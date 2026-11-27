@@ -1,0 +1,231 @@
+{
+  "volume": {
+    "database_size": "9935 kB",
+    "athletes": 7,
+    "trainings": 628,
+    "bookings": 102,
+    "sessions": 25
+  },
+  "summary": [
+    {
+      "endpoint": "dashboard",
+      "level": 1,
+      "requests": 200,
+      "errors": 0,
+      "median": 60.2,
+      "p95": 66.3,
+      "max": 81.1,
+      "rps": 18.09,
+      "duration": 11.06
+    },
+    {
+      "endpoint": "dashboard",
+      "level": 4,
+      "requests": 100,
+      "errors": 0,
+      "median": 59.0,
+      "p95": 76.9,
+      "max": 79.1,
+      "rps": 65.53,
+      "duration": 1.53
+    },
+    {
+      "endpoint": "dashboard",
+      "level": 8,
+      "requests": 96,
+      "errors": 0,
+      "median": 77.6,
+      "p95": 99.1,
+      "max": 110.8,
+      "rps": 100.72,
+      "duration": 0.95
+    },
+    {
+      "endpoint": "dashboard",
+      "level": 16,
+      "requests": 96,
+      "errors": 0,
+      "median": 150.2,
+      "p95": 178.7,
+      "max": 205.1,
+      "rps": 102.5,
+      "duration": 0.94
+    },
+    {
+      "endpoint": "athletes",
+      "level": 1,
+      "requests": 200,
+      "errors": 0,
+      "median": 45.3,
+      "p95": 55.2,
+      "max": 61.1,
+      "rps": 24.65,
+      "duration": 8.12
+    },
+    {
+      "endpoint": "athletes",
+      "level": 4,
+      "requests": 100,
+      "errors": 0,
+      "median": 44.1,
+      "p95": 55.4,
+      "max": 62.9,
+      "rps": 94.08,
+      "duration": 1.06
+    },
+    {
+      "endpoint": "athletes",
+      "level": 8,
+      "requests": 96,
+      "errors": 0,
+      "median": 45.5,
+      "p95": 62.6,
+      "max": 79.9,
+      "rps": 173.84,
+      "duration": 0.55
+    },
+    {
+      "endpoint": "athletes",
+      "level": 16,
+      "requests": 96,
+      "errors": 0,
+      "median": 82.0,
+      "p95": 103.6,
+      "max": 110.9,
+      "rps": 183.25,
+      "duration": 0.52
+    },
+    {
+      "endpoint": "schedule",
+      "level": 1,
+      "requests": 200,
+      "errors": 0,
+      "median": 57.3,
+      "p95": 69.2,
+      "max": 83.6,
+      "rps": 18.49,
+      "duration": 10.82
+    },
+    {
+      "endpoint": "schedule",
+      "level": 4,
+      "requests": 100,
+      "errors": 0,
+      "median": 81.1,
+      "p95": 105.6,
+      "max": 128.5,
+      "rps": 47.36,
+      "duration": 2.11
+    },
+    {
+      "endpoint": "schedule",
+      "level": 8,
+      "requests": 96,
+      "errors": 0,
+      "median": 133.5,
+      "p95": 166.6,
+      "max": 174.1,
+      "rps": 58.01,
+      "duration": 1.65
+    },
+    {
+      "endpoint": "schedule",
+      "level": 16,
+      "requests": 96,
+      "errors": 0,
+      "median": 282.4,
+      "p95": 331.2,
+      "max": 382.9,
+      "rps": 56.64,
+      "duration": 1.69
+    },
+    {
+      "endpoint": "booking",
+      "level": 1,
+      "requests": 200,
+      "errors": 0,
+      "median": 60.9,
+      "p95": 65.5,
+      "max": 75.0,
+      "rps": 17.48,
+      "duration": 11.44
+    },
+    {
+      "endpoint": "booking",
+      "level": 4,
+      "requests": 100,
+      "errors": 0,
+      "median": 62.1,
+      "p95": 83.1,
+      "max": 91.8,
+      "rps": 62.22,
+      "duration": 1.61
+    },
+    {
+      "endpoint": "booking",
+      "level": 8,
+      "requests": 96,
+      "errors": 0,
+      "median": 116.0,
+      "p95": 135.8,
+      "max": 152.2,
+      "rps": 66.98,
+      "duration": 1.43
+    },
+    {
+      "endpoint": "booking",
+      "level": 16,
+      "requests": 96,
+      "errors": 0,
+      "median": 228.3,
+      "p95": 250.5,
+      "max": 265.1,
+      "rps": 68.09,
+      "duration": 1.41
+    },
+    {
+      "endpoint": "report",
+      "level": 1,
+      "requests": 200,
+      "errors": 0,
+      "median": 59.6,
+      "p95": 64.9,
+      "max": 67.0,
+      "rps": 18.41,
+      "duration": 10.86
+    },
+    {
+      "endpoint": "report",
+      "level": 4,
+      "requests": 100,
+      "errors": 0,
+      "median": 49.4,
+      "p95": 64.6,
+      "max": 68.9,
+      "rps": 80.43,
+      "duration": 1.24
+    },
+    {
+      "endpoint": "report",
+      "level": 8,
+      "requests": 96,
+      "errors": 0,
+      "median": 55.5,
+      "p95": 74.4,
+      "max": 85.2,
+      "rps": 134.55,
+      "duration": 0.71
+    },
+    {
+      "endpoint": "report",
+      "level": 16,
+      "requests": 96,
+      "errors": 0,
+      "median": 102.6,
+      "p95": 130.2,
+      "max": 140.5,
+      "rps": 146.9,
+      "duration": 0.65
+    }
+  ]
+}
